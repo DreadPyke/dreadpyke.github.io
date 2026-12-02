@@ -26,6 +26,8 @@
   <li><b>Play time (usage access).</b> If you allow Android's usage access, OVERDRIVE reads how long each app was in the foreground to show your play time and which apps a boost stopped, and (Premium, if you turn on Autopilot or session reports) to notice which game is open. This is read on your phone and never leaves it.</li>
   <li><b>Device readings.</b> Memory, storage, battery, temperature, chipset, screen refresh rate and network type are read live from your phone to show them in the app. They are not stored or sent anywhere.</li>
   <li><b>Session reports and network history</b> (Premium, if you turn them on). While a game is open, OVERDRIVE records that session’s length, battery used, peak temperature, throttling and ping, and it can check ping once a minute for your network history. These records are kept in the app’s own storage on your phone (the last 500 sessions and 7 days of network checks) and never leave it. Stats → Clear history, or uninstalling, deletes them.</li>
+  <li><b>Session summary</b> (on unless you turn it off in Settings). While a boost session is on, OVERDRIVE checks every few minutes which of your games was open (usage access) and notes the battery level and temperature, so it can show one notification after you play: time played, battery used and the highest temperature it saw. It is worked out on your phone, not stored as a history, and never leaves it.</li>
+  <li><b>Home screen widget.</b> If you add it, the widget shows your four most recently played games. The list comes from the app on your phone.</li>
   <li><b>Installed apps.</b> OVERDRIVE lists apps that have a launcher icon so you can launch your games and choose protected apps. The list stays on your phone.</li>
 </ul>
 
@@ -34,8 +36,8 @@
   <li><b>Close other apps</b>: Boost asks Android to stop the background processes of other apps.</li>
   <li><b>Do Not Disturb access</b> (optional): to silence notifications during a boost session or in Focus mode.</li>
   <li><b>Display over other apps</b> (optional): only for the Game HUD panel you turn on.</li>
-  <li><b>Notifications</b> (optional): to show the active boost session and the Game HUD.</li>
-  <li><b>Usage access</b> (optional): for play-time stats, as above.</li>
+  <li><b>Notifications</b> (optional): to show the active boost session, the session summary after you play, and the Game HUD.</li>
+  <li><b>Usage access</b> (optional): for play-time stats and the session summary, as above.</li>
   <li><b>Audio settings</b>: for the system-wide equalizer you turn on.</li>
   <li><b>Internet and network state</b>: for the network check and the HUD's ping, and for ads.</li>
   <li><b>Shizuku</b> (optional, for Max performance in OVERDRIVE+ Mode): if you install and allow Shizuku, OVERDRIVE uses it to change Android's own game settings (performance mode, resolution, frame-rate cap) for the games you pick. Nothing is sent anywhere.</li>
@@ -45,7 +47,7 @@
 <p>The ping test and the HUD's ping open a short connection to public cloud endpoints in several regions (Amazon Web Services) to time the round trip. No personal data is sent; like any connection, those servers see your IP address.</p>
 
 <h2>Ads</h2>
-<p>The free version shows ads from Google AdMob. Google may collect and use data such as your device's advertising ID, IP address and app interactions to show ads, measure them and prevent fraud. In the UK, EU and other places that require it, the app asks for your consent first, and you can change your choice at any time in Settings → About → Ad privacy choices. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+<p>The free version shows ads from Google AdMob. Google may collect and use data such as your device's advertising ID, IP address and app interactions to show ads, measure them and prevent fraud. Once a day you can choose to watch a rewarded ad to try OVERDRIVE+ Mode for one launch; it only plays when you tap Watch ad. In the UK, EU and other places that require it, the app asks for your consent first, and you can change your choice at any time in Settings → About → Ad privacy choices. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
 <h2>Premium</h2>
 <p>OVERDRIVE Premium is a monthly subscription sold through Google Play. Google handles the payment, renewals and cancellations; OVERDRIVE only learns whether your Google account has an active subscription, so it can unlock OVERDRIVE+ Mode and turn ads off.</p>
